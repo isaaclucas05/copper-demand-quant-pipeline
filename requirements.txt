@@ -1,0 +1,22 @@
+# Tabular Data & Numerics
+polars>=1.0.0
+pyarrow>=15.0.0
+numpy>=1.26.0
+
+# Market & Macro Data Ingestion
+yfinance>=0.2.40
+fredapi>=0.5.2
+requests>=2.31.0
+
+# Machine Learning & Time Series
+lightgbm>=4.3.0
+scikit-learn>=1.4.0
+
+# Configuration, Utilities & Typing
+python-dotenv>=1.0.1
+pydantic>=2.6.0
+tqdm>=4.66.0
+
+# Dashboard & Visualization
+streamlit>=1.35.0
+plotly>=5.20.0

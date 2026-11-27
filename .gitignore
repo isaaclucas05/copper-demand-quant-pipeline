@@ -1,0 +1,28 @@
+# Byte-compiled / optimized / ambient files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables & secrets
+.env
+
+# Data files (Never commit raw or processed parquets to Git)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# VS Code runtime state
+.vscode/*
+!.vscode/settings.json
+
+!data/processed/features_engineered.parquet
